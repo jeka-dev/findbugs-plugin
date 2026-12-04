@@ -1,0 +1,8 @@
+/.jeka-work
+/jeka-output
+/sample/.jeka-work
+/sample/jeka-output
+*.iml
+*.iws
+*.ipr
+.DS_Store
