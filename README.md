@@ -17,7 +17,7 @@ Tested with JeKa `0.11.75`.
 Add the plugin to your `jeka.properties`:
 
 ```properties
-jeka.classpath=dev.jeka:findbugs-plugin:0.11.75-0
+jeka.classpath=dev.jeka:findbugs-plugin:0.11.75-1
 @findbugs=on
 ```
 
@@ -27,7 +27,7 @@ With the default settings, SpotBugs will run automatically after every compilati
 ## Configuration Example
 
 ```properties
-jeka.classpath=dev.jeka:findbugs-plugin:0.11.75-0
+jeka.classpath=dev.jeka:findbugs-plugin:0.11.75-1
 
 @project=on
 @findbugs=on
