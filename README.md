@@ -1,5 +1,10 @@
 # FindBugs / SpotBugs Plugin for JeKa
 
+[![Build](https://img.shields.io/github/actions/workflow/status/jeka-dev/findbugs-plugin/main.yml?branch=master)](https://github.com/jeka-dev/findbugs-plugin/actions/workflows/main.yml)
+[![Maven Central](https://img.shields.io/maven-central/v/dev.jeka/findbugs-plugin)](https://central.sonatype.com/artifact/dev.jeka/findbugs-plugin)
+[![JeKa](https://img.shields.io/badge/JeKa-0.11.75-blue)](https://jeka.dev)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue)](https://www.apache.org/licenses/LICENSE-2.0)
+
 A JeKa plugin for running [SpotBugs](https://spotbugs.github.io/) static analysis on compiled Java bytecode.
 
 SpotBugs is the actively maintained successor to FindBugs. It scans compiled `.class` files for
