@@ -1,3 +1,5 @@
 ## Lines here mean that a plugin version is not compatible with a JeKa version and above.
 ## Format: <pluginVersion> : <jekaVersion>
 ## Example: 1.0.0 : 0.11.60   means plugin <= 1.0.0 is broken with JeKa >= 0.11.60
+# JeKa 0.11.77 finds only the KBeans declared in META-INF/jeka-kbeans (jeka-dev/jeka#464)
+0.11.75-1 : 0.11.77
