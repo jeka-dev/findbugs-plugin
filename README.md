@@ -1,9 +1,9 @@
-# FindBugs / SpotBugs Plugin for JeKa
+# SpotBugs Plugin for JeKa
 
-[![Build](https://img.shields.io/github/actions/workflow/status/jeka-dev/findbugs-plugin/main.yml?branch=master)](https://github.com/jeka-dev/findbugs-plugin/actions/workflows/main.yml)
-[![Maven Central](https://img.shields.io/maven-central/v/dev.jeka/findbugs-plugin)](https://central.sonatype.com/artifact/dev.jeka/findbugs-plugin)
+[![Build](https://img.shields.io/github/actions/workflow/status/jeka-dev/spotbugs-plugin/main.yml?branch=master)](https://github.com/jeka-dev/spotbugs-plugin/actions/workflows/main.yml)
+[![Maven Central](https://img.shields.io/maven-central/v/dev.jeka/spotbugs-plugin)](https://central.sonatype.com/artifact/dev.jeka/spotbugs-plugin)
 [![JeKa](https://img.shields.io/badge/JeKa-0.11.80-blue)](https://jeka.dev)
-[![License](https://img.shields.io/github/license/jeka-dev/findbugs-plugin)](LICENSE)
+[![License](https://img.shields.io/github/license/jeka-dev/spotbugs-plugin)](LICENSE)
 
 A JeKa plugin for running [SpotBugs](https://spotbugs.github.io/) static analysis on compiled Java bytecode.
 
@@ -17,8 +17,8 @@ common bugs such as null-pointer dereferences, resource leaks and incorrect API 
 Add the plugin to your `jeka.properties`:
 
 ```properties
-jeka.classpath=dev.jeka:findbugs-plugin:0.11.80-0
-@findbugs=on
+jeka.classpath=dev.jeka:spotbugs-plugin:<version>
+@spotbugs=on
 ```
 
 With the default settings, SpotBugs will run automatically after every compilation
@@ -27,25 +27,25 @@ With the default settings, SpotBugs will run automatically after every compilati
 ## Configuration Example
 
 ```properties
-jeka.classpath=dev.jeka:findbugs-plugin:0.11.80-0
+jeka.classpath=dev.jeka:spotbugs-plugin:<version>
 
 @project=on
-@findbugs=on
+@spotbugs=on
 
 # Optional properties
-@findbugs.effort=default          # min | default | max
-@findbugs.reportLevel=medium      # low | medium | high
-@findbugs.htmlReport=true
-@findbugs.xmlReport=true
-@findbugs.failOnBugs=false
-# @findbugs.excludeFilterFile=spotbugs-exclude.xml
-# @findbugs.spotbugsVersion=4.10.5
+@spotbugs.effort=default          # min | default | max
+@spotbugs.reportLevel=medium      # low | medium | high
+@spotbugs.htmlReport=true
+@spotbugs.xmlReport=true
+@spotbugs.failOnBugs=false
+# @spotbugs.excludeFilterFile=spotbugs-exclude.xml
+# @spotbugs.spotbugsVersion=4.10.5
 ```
 
 Run the analysis explicitly:
 
 ```
-jeka findbugs: run
+jeka spotbugs: run
 ```
 
 Or let it run automatically as part of a full build:
@@ -115,5 +115,5 @@ Create a `spotbugs-exclude.xml` file to suppress specific bug patterns:
 Then reference it:
 
 ```properties
-@findbugs.excludeFilterFile=spotbugs-exclude.xml
+@spotbugs.excludeFilterFile=spotbugs-exclude.xml
 ```

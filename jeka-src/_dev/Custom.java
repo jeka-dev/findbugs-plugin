@@ -14,7 +14,7 @@ class Custom extends KBean {
         // getManifest() returns a new manifest at each call: the range must be added by a customizer to reach the jar.
         baseKBean.manifestCustomizers.append(JkJekaVersionRanges.manifestCustomizer(
                 "0.11.80",
-                "https://raw.githubusercontent.com/jeka-dev/findbugs-plugin/master/breaking_versions.txt"));
+                "https://raw.githubusercontent.com/jeka-dev/spotbugs-plugin/master/breaking_versions.txt"));
     }
 
 }

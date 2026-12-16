@@ -1,4 +1,4 @@
-package dev.jeka.plugins.findbugs;
+package dev.jeka.plugins.spotbugs;
 
 import dev.jeka.core.api.depmanagement.JkDepSuggest;
 import dev.jeka.core.api.project.JkProject;
@@ -26,8 +26,8 @@ import java.nio.file.Paths;
  * Reports are written to {@code jeka-output/spotbugs-report/} (HTML and/or XML).
  */
 @JkDoc("Run SpotBugs static analysis on compiled bytecode.")
-@JkDocUrl("https://github.com/jeka-dev/findbugs-plugin")
-public class FindbugsKBean extends KBean {
+@JkDocUrl("https://github.com/jeka-dev/spotbugs-plugin")
+public class SpotbugsKBean extends KBean {
 
     @JkDoc("SpotBugs analysis effort level: min, default, or max. Higher effort is more thorough but slower.")
     @JkSuggest({"min", "default", "max"})

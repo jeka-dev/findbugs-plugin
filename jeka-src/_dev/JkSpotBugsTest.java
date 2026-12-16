@@ -1,6 +1,6 @@
 package _dev;
 
-import dev.jeka.plugins.findbugs.JkSpotBugs;
+import dev.jeka.plugins.spotbugs.JkSpotBugs;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;

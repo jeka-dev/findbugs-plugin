@@ -18,7 +18,7 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  */
 class KBeanDeclarationTest {
 
-    private static final String KBEAN_CLASS = "dev.jeka.plugins.findbugs.FindbugsKBean";
+    private static final String KBEAN_CLASS = "dev.jeka.plugins.spotbugs.SpotbugsKBean";
 
     @Test
     void jekaKbeans_declaresThePluginKBean() throws Exception {
@@ -27,7 +27,7 @@ class KBeanDeclarationTest {
         assertTrue(declared.contains(KBEAN_CLASS), "META-INF/jeka-kbeans doesn't declare " + KBEAN_CLASS
                 + ". Declared: " + declared);
         for (String className : declared) {
-            if (className.startsWith("dev.jeka.plugins.findbugs.")) {
+            if (className.startsWith("dev.jeka.plugins.spotbugs.")) {
                 Class<?> clazz = Class.forName(className);
                 assertTrue(KBean.class.isAssignableFrom(clazz), className + " is not a KBean");
             }

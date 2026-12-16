@@ -1,4 +1,4 @@
-package dev.jeka.plugins.findbugs;
+package dev.jeka.plugins.spotbugs;
 
 import dev.jeka.core.api.depmanagement.JkDepSuggest;
 import dev.jeka.core.api.depmanagement.JkRepo;
