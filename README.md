@@ -17,7 +17,7 @@ common bugs such as null-pointer dereferences, resource leaks and incorrect API 
 Add the plugin to your `jeka.properties`:
 
 ```properties
-jeka.classpath=dev.jeka:spotbugs-plugin:<version>
+jeka.classpath=dev.jeka:spotbugs-plugin:0.11.80-1
 @spotbugs=on
 ```
 
@@ -27,7 +27,7 @@ With the default settings, SpotBugs will run automatically after every compilati
 ## Configuration Example
 
 ```properties
-jeka.classpath=dev.jeka:spotbugs-plugin:<version>
+jeka.classpath=dev.jeka:spotbugs-plugin:0.11.80-1
 
 @project=on
 @spotbugs=on
