@@ -42,16 +42,19 @@ jeka.classpath=dev.jeka:spotbugs-plugin:0.11.80-1
 # @spotbugs.spotbugsVersion=4.10.5
 ```
 
-Run the analysis explicitly:
+With `@spotbugs=on`, SpotBugs runs after each compilation of the project:
 
 ```
-jeka spotbugs: run
+jeka project: compile    # compiles, then runs SpotBugs
+jeka project: pack       # full build, SpotBugs included
 ```
 
-Or let it run automatically as part of a full build:
+`jeka spotbugs: run` analyses the classes already compiled in `jeka-output/classes`, without compiling them. On a
+project not compiled yet, it only warns `class directory not found ... analysis skipped`. Don't add it after
+`project: compile`, which already runs SpotBugs, unless `@spotbugs.configureProject=false`:
 
 ```
-jeka project: pack
+jeka project: compile spotbugs: run    # with @spotbugs.configureProject=false
 ```
 
 ## KBean Reference
