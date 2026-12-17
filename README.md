@@ -10,7 +10,7 @@ A JeKa plugin for running [SpotBugs](https://spotbugs.github.io/) static analysi
 SpotBugs is the actively maintained successor to FindBugs. It scans compiled `.class` files for
 common bugs such as null-pointer dereferences, resource leaks and incorrect API usage.
 
-*This plugin requires JeKa 0.11.80 or greater. Tested with JeKa 0.11.80.*
+*This plugin requires JeKa 0.11.80 or greater. Tested with JeKa 0.11.83.*
 
 ## Add to Your Project
 
